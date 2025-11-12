@@ -1,0 +1,12 @@
+<div class="col-md-10">
+  <div class="row">
+      <app-shopping-list-edit></app-shopping-list-edit>
+  </div>
+  <hr>
+  <ul class="list-group">
+    <a class="list-group-item" style="cursor: pointer" 
+    *ngFor="let ingredient of (shoppingState | async).ingredients; let i = index"
+    (click)="OnclickIngredient(i)">
+    {{ingredient.name}} ({{ingredient.amount}})</a>
+  </ul>
+</div>

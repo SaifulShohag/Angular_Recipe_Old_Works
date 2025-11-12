@@ -1,0 +1,33 @@
+<form (ngSubmit)="onSignIn(f)" #f="ngForm" style="padding: 20px; padding-top: 0px;">
+    <fieldset class="col-md-6 well">
+      <h4>Sign in</h4>
+      <div class="row">
+        <section class="form-group col-md-11">
+          <label for="fullname">User Name</label>
+          <input class="form-control" type="text" id="fullname" name="fullname" ngModel>
+        </section>
+      </div>
+      <div class="row">
+        <section class="form-group col-md-11">
+          <label for="username">User Name</label>
+          <input class="form-control" type="text" id="username" name="username" ngModel>
+        </section>
+      </div>
+      <div class="row">
+        <section class="form-group col-md-11">
+          <label for="password">Password</label>
+          <input class="form-control" type="password" id="password" name="password" ngModel>
+        </section>
+      </div>
+      <div class="row">
+        <section class="form-group col-md-11">
+          <label for="email">Password</label>
+          <input class="form-control" type="email" id="email" name="email" ngModel>
+        </section>
+      </div>
+      <div class="btn-toolbar">
+        <button class="btn btn-success btn-sm">Register</button>
+        <button class="btn btn-primary btn-sm" routerLink="/sign-in">Sign in</button>
+      </div>
+    </fieldset>
+  </form>
